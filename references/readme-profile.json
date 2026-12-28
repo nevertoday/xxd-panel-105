@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 105｜Poetic Space Anthology: first picks the single most beautiful moment in a photo — one core subject with very little else, dropping clutter and ordinary background — then rebuilds it as a poetic minimalist paper collage with monoprint, screen-print and Risograph-style texture: flat paper-like colour pieces cut, torn and layered into simple shapes, grain, dry-brush, missed ink and slight misregistration, a recropped, rescaled composition with one focal point inside large negative space, a soft, clear limited palette distilled from the photo against paper white, and a few quiet words placed like a whispered note in an art publication. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-105 or asks for minimalist cut-paper collage, Risograph or screen-print style, or poetic negative-space art from a photo.",
-  "short_description": "诗意留白集：只挑出照片里最美的一幕，做成 Risograph 质感的极简纸片拼贴",
+  "short_description": "粗撕彩纸块·孔版漏印·幼儿园墙报：只挑出照片里最美的一幕，做成 Risograph 质感的极简纸片拼贴",
   "zh-CN": {
-    "name": "诗意留白集",
+    "name": "粗撕彩纸块·孔版漏印·幼儿园墙报",
+    "old_name": "诗意留白集",
+    "open": "毛绒玩偶和逆光花草，到了画里全成了带毛边的粗纸块，满屏背景也只留几片色纸，再配上几行字。",
+    "points": [
+      {
+        "title": "大叫的公鸡配鸡汤",
+        "text": "毛毡公鸡张大黄嘴朝右喊，嘴边蹦出三条橘黄纸条，右边还用粗墨甩出一声大叫。可底下印着「小惊喜让一天更明亮」，字越客气，那张大嘴就越滑稽。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "橘黄兼了两份工",
+        "text": "细黑的伞骨线从蒲公英花心支开，扎进干擦露白的纸圈里。夕阳的橘黄一半染在绒球边上，一半裁成圆片垫在花茎后，不用画强光，落日就亮在纸上了。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "提示词里有个词叫「漏印」，要的是油墨没吃满、色块里露出底纸白点的样子。写拼贴时把漏印和手撕毛边绑在一起，大块纯色就有粗糙纸感，不会显得死板。",
+    "trick_prompt": "极简纸本拼贴，主体用带手撕毛边的扁平色块，有孔版漏印与干擦露白肌理，背景留少量几何色纸与粗纹纸底，角落配几行小字。",
+    "when": "毛绒玩偶、卡通头像、逆光花草，或者一只宠物的照片，拿来做就行。",
     "tagline": "只挑出照片里最美的一幕，做成一张安静的极简纸片拼贴。",
     "look": "先从照片里挑出最好看、最有气质的一个主体或关系，其余杂乱背景和普通细节都舍掉。保留的部分被概括成纸片、色块和简单几何形，像剪开、撕下再叠贴上去，带丝网和 Risograph 式的颗粒、漏印、干擦和轻微套色偏差。构图可以重新裁切、放大或偏置，只有一个视觉重心，四周是大片纸白。颜色是从照片里提出的柔和有限色盘，有主色、辅助色和一处点睛。文字只有几个词或一短句，像艺术刊物里的轻声注释。",
     "traits": ["最美一幕", "极简纸本拼贴", "单版画丝网", "Risograph 质感", "有限色盘", "大面积留白"],
