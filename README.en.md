@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 105｜Poetic Space Anthology
+# XXD Panel 105｜Rough Torn Paper · Risograph Print · Nursery Wall Display
 
 **Picks the single most beautiful moment in a photo and turns it into a quiet, minimal paper collage.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A felt toy and backlit flowers become rough-edged paper shapes in the finished artwork. Even the backgrounds are pared back to a few scraps of coloured paper, with a few lines of type alongside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A shouting rooster, a gentle motto"><br><strong>A shouting rooster, a gentle motto</strong><br>In the rooster image, a felt rooster throws its yellow beak open and calls to the right. Three orange-yellow paper strips spring from its beak, while a rough black brushstroke spells out “Oh!” on the right. Below it, “Small Surprises Make a Brighter Day” sits politely in small type. That calm little motto makes the huge open beak even funnier.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Orange does double duty"><br><strong>Orange does double duty</strong><br>In the dandelion image, fine black lines spread from the flower's centre, linking the seed head to a pale, dry-rubbed paper ring. Sunset orange rims part of the seed head, then reappears as a round shape behind the stem. No need to paint strong light; the sunset glows right on the paper.</td>
+  </tr>
+</table>
+
+**Steal this trick:** One useful prompt term is “misprint”: ink doesn't cover the paper completely, so tiny white flecks show through the colour. Pair ink dropout with hand-torn edges in a collage prompt. The broad solid shapes pick up a rough paper feel and don't look stiff.
+
+Copy this line:
+
+> Minimal paper collage, with the subject made from flat colour shapes with hand-torn edges, risograph misprints and dry-rubbed texture that lets the paper show through, a few geometric paper shapes and a rough paper ground in the background, and a few small lines of type in a corner.
+
+**When to use it:** Try it with a plush toy, a cartoon portrait, backlit flowers, or a photo of a pet.
+
+**Formerly:** Poetic Space Anthology<br>**Keywords:** The one best moment · Minimal paper collage · Monoprint and screen print · Risograph texture · Limited palette · Wide negative space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 105 prompt.
 
-- **What it looks like:** First the photo's most graceful subject or relationship is chosen, and the clutter, ordinary background and repeated details are let go. What remains is summed up as paper pieces, colour blocks and simple geometric shapes that look cut, torn and layered, with screen-print and Risograph-style grain, missed ink, dry-brush marks and slight misregistration. The composition may be recropped, enlarged or shifted, with a single focal point surrounded by wide paper white. Colours are a soft, limited palette distilled from the photo, with a main colour, a supporting one and one accent. Text is only a few words or a short line, like a quiet note in an art publication.
-- **Keywords:** The one best moment · Minimal paper collage · Monoprint and screen print · Risograph texture · Limited palette · Wide negative space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

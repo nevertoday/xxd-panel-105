@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 105｜Poetic Space Anthology: first picks the single most beautiful moment in a photo — one core subject with very little else, dropping clutter and ordinary background — then rebuilds it as a poetic minimalist paper collage with monoprint, screen-print and Risograph-style texture: flat paper-like colour pieces cut, torn and layered into simple shapes, grain, dry-brush, missed ink and slight misregistration, a recropped, rescaled composition with one focal point inside large negative space, a soft, clear limited palette distilled from the photo against paper white, and a few quiet words placed like a whispered note in an art publication. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-105 or asks for minimalist cut-paper collage, Risograph or screen-print style, or poetic negative-space art from a photo.",
+  "skill_description": "XXD Panel 105｜Rough Torn Paper · Risograph Print · Nursery Wall Display: first picks the single most beautiful moment in a photo — one core subject with very little else, dropping clutter and ordinary background — then rebuilds it as a poetic minimalist paper collage with monoprint, screen-print and Risograph-style texture: flat paper-like colour pieces cut, torn and layered into simple shapes, grain, dry-brush, missed ink and slight misregistration, a recropped, rescaled composition with one focal point inside large negative space, a soft, clear limited palette distilled from the photo against paper white, and a few quiet words placed like a whispered note in an art publication. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-105 or asks for minimalist cut-paper collage, Risograph or screen-print style, or poetic negative-space art from a photo.",
   "short_description": "粗撕彩纸块·孔版漏印·幼儿园墙报：只挑出照片里最美的一幕，做成 Risograph 质感的极简纸片拼贴",
   "zh-CN": {
     "name": "粗撕彩纸块·孔版漏印·幼儿园墙报",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Poetic Space Anthology",
+    "name": "Rough Torn Paper · Risograph Print · Nursery Wall Display",
+    "old_name": "Poetic Space Anthology",
+    "open": "A felt toy and backlit flowers become rough-edged paper shapes in the finished artwork. Even the backgrounds are pared back to a few scraps of coloured paper, with a few lines of type alongside.",
+    "points": [
+      {
+        "title": "A shouting rooster, a gentle motto",
+        "text": "In the rooster image, a felt rooster throws its yellow beak open and calls to the right. Three orange-yellow paper strips spring from its beak, while a rough black brushstroke spells out “Oh!” on the right. Below it, “Small Surprises Make a Brighter Day” sits politely in small type. That calm little motto makes the huge open beak even funnier.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Orange does double duty",
+        "text": "In the dandelion image, fine black lines spread from the flower's centre, linking the seed head to a pale, dry-rubbed paper ring. Sunset orange rims part of the seed head, then reappears as a round shape behind the stem. No need to paint strong light; the sunset glows right on the paper.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "One useful prompt term is “misprint”: ink doesn't cover the paper completely, so tiny white flecks show through the colour. Pair ink dropout with hand-torn edges in a collage prompt. The broad solid shapes pick up a rough paper feel and don't look stiff.",
+    "trick_prompt": "Minimal paper collage, with the subject made from flat colour shapes with hand-torn edges, risograph misprints and dry-rubbed texture that lets the paper show through, a few geometric paper shapes and a rough paper ground in the background, and a few small lines of type in a corner.",
+    "when": "Try it with a plush toy, a cartoon portrait, backlit flowers, or a photo of a pet.",
     "tagline": "Picks the single most beautiful moment in a photo and turns it into a quiet, minimal paper collage.",
     "look": "First the photo's most graceful subject or relationship is chosen, and the clutter, ordinary background and repeated details are let go. What remains is summed up as paper pieces, colour blocks and simple geometric shapes that look cut, torn and layered, with screen-print and Risograph-style grain, missed ink, dry-brush marks and slight misregistration. The composition may be recropped, enlarged or shifted, with a single focal point surrounded by wide paper white. Colours are a soft, limited palette distilled from the photo, with a main colour, a supporting one and one accent. Text is only a few words or a short line, like a quiet note in an art publication.",
     "traits": ["The one best moment", "Minimal paper collage", "Monoprint and screen print", "Risograph texture", "Limited palette", "Wide negative space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "詩的余白集",
-    "tagline": "写真でいちばん美しい一瞬だけを選び、静かなミニマルな紙のコラージュにします。",
+    "name": "毛羽立つ色紙片・リソグラフ印刷・幼稚園の壁新聞",
+    "old_name": "詩的余白集",
+    "open": "フェルトのニワトリも、逆光の草花も、絵の中では毛羽立った紙片になります。背景には数枚の色紙だけを残し、数行の文字を添えています。",
+    "points": [
+      {
+        "title": "叫ぶニワトリと丁寧なひと言",
+        "text": "ニワトリの絵では、フェルトのニワトリが黄色のくちばしを大きく開け、右に向かって叫んでいます。くちばしの脇には橙色の線が3本飛び、右側には太い墨文字で叫び声。下には「Small Surprises Make a Brighter Day.」とあります。控えめなひと言と大きなくちばしの取り合わせが、なんともおかしいですね。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "橙色が二役",
+        "text": "タンポポの絵では、花芯から細い黒線が放射状に伸び、白くかすれた紙でできた綿毛の輪に差し込んでいます。夕日の橙色は、綿毛の縁を照らし、花茎の後ろに敷かれた丸い紙にも使われています。強い光を描き込まなくても、夕日が紙の上にぱっと灯ります。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "「リソグラフ印刷のかすれ」という言葉で、インクが紙に均一にのらず、色面の中に下地の白が点々と見える感じを指定できます。コラージュでは、かすれと手でちぎった縁を組み合わせるのがコツ。大きなベタ面にも紙らしい粗さが出て、のっぺりしません。",
+    "trick_prompt": "ミニマルな紙のコラージュ。主役は手でちぎった毛羽立つ縁のある平らな色面。孔版印刷のかすれとかすれ塗りで、下地の白が見える質感。背景には少量の幾何学的な色紙と粗い紙地。隅に小さな文字を数行。",
+    "when": "ぬいぐるみ、カートゥーン風の顔、逆光の草花、またはペットの写真に使えます。",
+    "tagline": "写真の中からいちばん美しい一瞬だけを選び、静かなミニマルな紙のコラージュに仕上げます。",
     "look": "まず写真の中でいちばん美しく、品のある主役や関係をひとつ選び、雑然とした背景や平凡な細部は手放します。残った部分は紙片、色面、単純な幾何形にまとめられ、切って、ちぎって、重ねて貼ったように見えます。シルクスクリーンやリソグラフ風の粒子、かすれ、ドライブラシ、わずかな版ずれが残ります。構図は切り直したり、拡大したり、ずらしたりしてよく、視線の中心はひとつだけ、周りは広い紙の白です。色は写真から取り出した柔らかく限られたパレットで、主色、補助色、差し色がひとつずつ。文字は数語か短い一行だけで、アート誌のささやくような注記のようです。",
-    "traits": ["いちばん美しい一瞬", "ミニマルな紙のコラージュ", "モノプリントとシルクスクリーン", "リソグラフの質感", "限られたパレット", "広い余白"],
+    "traits": ["いちばん美しい一瞬", "ミニマルな紙のコラージュ", "モノプリントとシルクスクリーン", "孔版印刷のかすれ", "色数を絞った色使い", "広い余白"],
     "good": [
       "雑然としているけれど美しい瞬間が隠れた日常写真：人混みの中の後ろ姿、ベランダの鉢花、テーブルのカップ",
       "流れの美しい主役：一本の枝、一羽のサギ、階段の手すり",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "시적 여백집",
-    "tagline": "사진에서 가장 아름다운 한 장면만 골라 고요한 미니멀 종이 콜라주로 만듭니다.",
+    "name": "거칠게 찢은 종이 · 리소그래프 인쇄 · 유치원 게시판",
+    "old_name": "시적 여백집",
+    "open": "복슬복슬한 인형과 역광을 받은 풀꽃도 그림에서는 가장자리가 거친 종이 조각이 돼요. 화면을 가득 채우던 배경은 색종이 몇 장으로 줄이고, 글도 몇 줄만 곁들여요.",
+    "points": [
+      {
+        "title": "입을 크게 벌린 수탉과 얌전한 문구",
+        "text": "펠트 수탉이 노란 부리를 크게 벌리고 오른쪽을 향해 외쳐요. 부리 옆에는 주황빛 종이 조각 세 개가 튀어나오고, 오른쪽에는 거친 먹선으로 'Oh!'라고 적혀 있어요. 그런데 아래에는 'Small Surprises Make a Brighter Day.'라고 쓰여 있어요. 얌전한 문구와 커다란 부리가 맞붙어서 더 우스워 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "귤빛의 두 가지 역할",
+        "text": "가느다란 검은 선들이 민들레 꽃 중심에서 퍼져 나와, 드라이 터치로 흰 바탕이 드러난 종이 원 안으로 뻗어요. 노을의 귤빛은 한쪽에서는 솜털 가장자리를 물들이고, 다른 쪽에서는 꽃줄기 뒤를 받치는 둥근 종이 조각이 돼요. 강한 빛을 그리지 않아도 종이 위에 해질녘이 환하게 살아나요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "프롬프트에서 '인쇄 빠짐'은 잉크가 고르게 묻지 않아 색면 곳곳에 바탕 종이의 흰 점이 드러나는 질감을 뜻해요. 콜라주를 쓸 때 인쇄 빠짐과 손으로 찢은 가장자리를 함께 넣으면, 넓은 단색 면에도 거친 종이 느낌이 살아나 딱딱해 보이지 않아요.",
+    "trick_prompt": "미니멀한 종이 콜라주, 주인공은 손으로 찢은 가장자리의 평면 색종이 조각, 인쇄 빠짐과 드라이 터치로 바탕의 흰 점이 드러나는 질감, 배경에는 기하학적 색종이 몇 장과 거친 종이 바탕, 모서리에 작은 글 몇 줄.",
+    "when": "펠트 인형, 만화 캐릭터 얼굴, 역광을 받은 풀꽃이나 반려동물 사진을 이 스타일로 만들어 보세요.",
+    "tagline": "사진에서 가장 아름다운 순간만 골라 고요하고 미니멀한 종이 콜라주로 만듭니다.",
     "look": "먼저 사진에서 가장 아름답고 기품 있는 주인공이나 관계 하나를 고르고, 어수선한 배경과 평범한 세부는 덜어냅니다. 남은 부분은 종이 조각, 색면, 단순한 기하 도형으로 요약되어 오리고 찢고 겹쳐 붙인 듯 보이며, 실크스크린과 리소그래프풍의 입자, 빠진 잉크, 마른 붓자국, 살짝 어긋난 인쇄가 남습니다. 구도는 다시 자르거나 키우거나 옮길 수 있고, 시선의 중심은 하나뿐이며 주위는 넓은 종이의 흰색입니다. 색은 사진에서 뽑아낸 부드럽고 제한된 팔레트로, 주색, 보조색, 포인트 색이 하나씩입니다. 글자는 몇 단어나 짧은 한 줄뿐으로, 예술 출판물 속 속삭이는 주석 같습니다.",
-    "traits": ["가장 아름다운 한 장면", "미니멀 종이 콜라주", "모노프린트·실크스크린", "리소그래프 질감", "제한된 팔레트", "넓은 여백"],
+    "traits": ["가장 아름다운 순간", "미니멀 종이 콜라주", "모노프린트와 실크스크린", "리소그래프 질감", "제한된 색상 팔레트", "넓은 여백"],
     "good": [
       "어수선하지만 아름다운 순간이 숨어 있는 일상 사진: 인파 속 뒷모습, 발코니의 화분, 탁자 위 컵 하나",
       "흐름이 아름다운 주인공: 나뭇가지 하나, 왜가리 한 마리, 계단 난간",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مختارات الفراغ الشعري",
-    "tagline": "يختار أجمل لحظة واحدة في الصورة ويحوّلها إلى كولاج ورقي هادئ شديد البساطة.",
+    "name": "كتل ورقية ممزقة · طباعة ريزوغراف · لوحة روضة أطفال",
+    "old_name": "مختارات الفراغ الشعري",
+    "open": "تتحول الدمية المحشوة والنباتات المضاءة من الخلف إلى كتل ورقية خشنة الحواف. لا يبقى من الخلفية الواسعة إلا قصاصات ملوّنة قليلة، وترافقها بضعة أسطر.",
+    "points": [
+      {
+        "title": "ديك يصيح وعبارة لطيفة",
+        "text": "في صورة الديك، يفتح الديك اللبادي منقاره الأصفر الكبير ويصيح نحو اليمين، وتقفز بجانبه ثلاثة شرائط ورقية برتقالية صفراء. وعلى اليمين تبرز «Oh!» بحروف سوداء خشنة، كأنها صيحة. وتقول العبارة أسفلها «Small Surprises Make a Brighter Day». وكلما ازدادت العبارة تهذيباً، بدا المنقار المفتوح أكثر إضحاكاً.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "البرتقالي يؤدي دورين",
+        "text": "في صورة الهندباء، تمتد خيوط سوداء رفيعة من قلب الزهرة وتتغلغل في دائرة ورقية يظهر بياضها من آثار الفرك الجاف. يظهر برتقالي الغروب عند حواف الكرة الزغبية، ويظهر أيضاً في قرص ورقي خلف الساق. لا حاجة إلى رسم ضوء قوي؛ فالغروب يضيء على الورق.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "في كلمات الموجّه مصطلح «الطباعة غير المكتملة»، والمقصود به أن الحبر لا يغطي الورق بالكامل، فتظهر نقاط بيضاء من الورق الأساسي داخل كتل اللون. عند كتابة موجّه للكولاج، اربط هذا الأثر بالحواف الممزقة يدوياً. هكذا تكتسب المساحات الكبيرة ذات اللون الواحد ملمساً ورقياً خشناً ولا تبدو جامدة.",
+    "trick_prompt": "كولاج ورقي بسيط، موضوعه كتل لونية مسطحة بحواف ممزقة يدوياً، مع أثر طباعة غير مكتملة وملمس فرك جاف يكشف بياض الورق، وخلفية فيها قصاصات هندسية ملوّنة قليلة وورق ذو سطح خشن، وبضعة أسطر صغيرة في الزاوية.",
+    "when": "جرّبها على دمية محشوة أو صورة كرتونية لوجه أو نباتات مضاءة من الخلف، أو حتى صورة حيوان أليف.",
+    "tagline": "تنتقي أجمل لحظة في الصورة وتحولها إلى كولاج ورقي هادئ وبسيط.",
     "look": "يُختار أولاً أرشق عنصر أو علاقة في الصورة، ويُترك الزحام والخلفية العادية والتفاصيل المكررة. ما يبقى يُلخَّص في قطع ورق ومساحات لونية وأشكال هندسية بسيطة تبدو مقصوصة وممزقة ومتراكبة، مع حبيبات الطباعة الحريرية وأسلوب الريزوغراف، ومواضع فاتها الحبر، وآثار فرشاة جافة، وانزياح طباعي خفيف. يمكن إعادة قص التكوين أو تكبيره أو إزاحته، مع نقطة تركيز واحدة يحيط بها بياض ورق واسع. الألوان لوحة محدودة ناعمة مستخلصة من الصورة، فيها لون رئيسي ولون مساند ولمسة واحدة لافتة. النص بضع كلمات أو سطر قصير فقط، كملاحظة هامسة في مطبوعة فنية.",
-    "traits": ["أجمل لحظة واحدة", "كولاج ورقي بسيط", "طباعة أحادية وحريرية", "ملمس الريزوغراف", "لوحة ألوان محدودة", "فراغ سلبي واسع"],
+    "traits": ["أجمل لحظة", "كولاج ورقي بسيط", "طباعة أحادية وطباعة بالشاشة الحريرية", "ملمس طباعة ريزوغراف", "لوحة ألوان محدودة", "مساحة سلبية واسعة"],
     "good": [
       "صور يومية مزدحمة تخفي لحظة جميلة: شخص من الخلف وسط الزحام، زهرة في أصيص على شرفة، فنجان على طاولة",
       "عناصر ذات خط رشيق: غصن، طائر بلشون، درابزين درج",

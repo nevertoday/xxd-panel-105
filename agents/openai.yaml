@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-105"
   short_description: "粗撕彩纸块·孔版漏印·幼儿园墙报：只挑出照片里最美的一幕，做成 Risograph 质感的极简纸片拼贴"
-  default_prompt: "Use $xxd-panel-105 to turn my photo into Poetic Space Anthology artwork."
+  default_prompt: "Use $xxd-panel-105 to turn my photo into Rough Torn Paper artwork."
 
 policy:
   allow_implicit_invocation: true
